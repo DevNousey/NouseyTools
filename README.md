@@ -2,7 +2,7 @@
 
 **A Windows media suite for editors.** Download, convert, compress, and edit in one app.
 
-![NouseyTools screenshot](https://i.imgur.com/MgSR6Yw.jpeg)
+![NouseyTools screenshot]([https://i.imgur.com/MgSR6Yw.jpeg](https://i.imgur.com/Tl6rK2O.png))
 
 ## ✨ Features
 
