@@ -1,0 +1,45 @@
+NouseyTools License (Non-Commercial, Attribution Required)
+
+Copyright (c) 2026 Nousey. All rights reserved except as granted below.
+Original project: https://github.com/DevNousey
+
+1. Permission
+   You may use, copy, modify, and redistribute this software and its source
+   code, free of charge, for personal, educational, and other non-commercial
+   purposes.
+
+2. Conditions
+   a) Attribution. Every copy, modified version, or redistribution must keep
+      the credit "Made by Nousey" and the link https://github.com/DevNousey
+      visible to users. The link must stay in the About/Credits section of the
+      software and in the README, and must not be removed or altered.
+   b) Marking changes. A modified version must clearly state that it was
+      changed and must not be presented as the original NouseyTools.
+   c) Same terms. Redistributions must carry this license unchanged.
+
+3. Restrictions
+   You may NOT:
+   - sell the software, a modified version, or any copy of it, or charge
+     money for access to it;
+   - include it in a paid product, paid bundle, paid course, or paid service;
+   - use it in a commercial or business context, including to generate
+     revenue directly or indirectly;
+   - remove, hide, or replace the credits or the GitHub link described above.
+
+4. Third-party components
+   This license does not cover third-party components. They keep their own
+   licenses: Dear ImGui (external/imgui/LICENSE.txt) and nlohmann/json
+   (external/json/LICENSE.MIT). FFmpeg, yt-dlp, and Deno are downloaded
+   separately and keep their own licenses.
+
+5. Disclaimer
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+   LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF
+   THE SOFTWARE.
+
+6. Termination
+   If you break these conditions, your permission ends automatically.
+
+Contact for commercial licensing: https://github.com/DevNousey
