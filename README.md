@@ -1,30 +1,55 @@
 # NouseyTools
 
-## Starten
-`NouseyTools.exe` doppelklicken. Beim ersten Start werden fehlende Komponenten
-(yt-dlp, Deno, FFmpeg, zusammen ueber 200 MB) von GitHub nach
-`%LOCALAPPDATA%\NouseyTools\bin` geladen. Dafuer ist Internet noetig.
+**A Windows media suite for editors.** Download, convert, compress, and edit in one app.
 
-## Weitergeben
-Nur `NouseyTools.exe` weitergeben. Der Quellcode steckt nicht darin.
+![NouseyTools screenshot](https://i.imgur.com/MgSR6Yw.jpeg)
 
-## Daten
-Einstellungen, Verlauf und Log: `%LOCALAPPDATA%\NouseyTools`
-Standardordner: `Downloads\NouseyTools` und `Videos\NouseyTools`
+## ✨ Features
 
-## Selbst bauen
-Visual Studio 2022 + CMake: `source\build.bat`.
-Cross-Build unter Linux: `cmake -S . -B build -DCMAKE_TOOLCHAIN_FILE=toolchain.cmake`
-(So wurde die EXE gebaut. Der MSVC-Build ist nicht getestet.)
+- ⬇️ **Downloader**: YouTube, TikTok and Instagram links, one per line for batches. Video up to 2160p, MP3, or cover image.
+- 🔄 **Converter**: video, audio and images in common formats, with trim, resolution, frame rate and bitrate.
+- 🗜️ **Compressor**: shrink videos by quality level or aim for a target file size.
+- 🖼️ **Image tools**: resize and convert pictures, or grab a thumbnail from a video.
+- 🎧 **Audio tools**: extract audio from clips or normalize loudness.
+- 📋 **Queue and history**: batch jobs with live progress and a searchable history.
+- 🔒 Your original files are never overwritten.
 
-## Kommandozeile
-    NouseyTools.exe --convert <datei> <format> <zielordner>
-    NouseyTools.exe --download <url> <zielordner> [0=Video 1=MP3 2=Cover]
+## 📦 Download
 
-## Grenzen
-- Reine Foto-Posts (Instagram, TikTok-Slideshows) kann yt-dlp meist nicht laden.
-  "Cover image" speichert das Vorschaubild.
-- Kein Installer, kein File Organizer, kein eigener Metadata Viewer.
+Get the latest version under **[Releases](https://github.com/DevNousey/NouseyTools/releases)**.
 
-## Credits
-Made by Nousey, TikTok [@nousey.vfx](https://www.tiktok.com/@nousey.vfx), GitHub [DevNousey](https://github.com/DevNousey)
+1. Unzip `NouseyTools-App.zip`.
+2. Start `NouseyTools.exe`.
+
+Requires Windows 10 or 11 (64-bit).
+
+## ⚠️ Notes
+
+- 🌐 On first start, the app downloads yt-dlp, Deno and FFmpeg (a few hundred MB). An internet connection is required.
+- 🛡️ The app is not code-signed, so Windows SmartScreen may warn you. Choose **More info** → **Run anyway**.
+- ✅ Only download content you have permission to use.
+- 🚫 Not affiliated with YouTube, TikTok or Instagram.
+
+## 🛠️ Build from source
+
+Requires Visual Studio 2022 and CMake. Run `build.bat`, or:
+
+```
+cmake -S . -B build
+cmake --build build --config Release
+```
+
+Command line:
+
+```
+NouseyTools.exe --convert <file> <format> <output folder>
+NouseyTools.exe --download <url> <output folder> [0=Video 1=MP3 2=Cover]
+```
+
+## 👤 Credits
+
+Made by **[DevNousey](https://github.com/DevNousey)**. Built with Dear ImGui, FFmpeg, yt-dlp and Deno.
+
+## 📄 License
+
+NouseyTools License (non-commercial, attribution required). See [LICENSE](LICENSE). Third-party components keep their own licenses.
